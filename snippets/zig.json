@@ -1,0 +1,9 @@
+{
+  "TestSnip": {
+    "prefix": "tSnip",
+    "body": [
+      "my test snip = ${1}",
+    ],
+    "description": "My test snip"
+  }
+}
